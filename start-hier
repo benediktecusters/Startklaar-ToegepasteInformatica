@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Startklaar voor Toegepaste Informatica</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; background-color: #f9f9f9; }
+        h1, h2 { color: #2c3e50; }
+        section { margin-bottom: 40px; }
+        a { color: #2980b9; text-decoration: none; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Startklaar voor Toegepaste Informatica</h1>
+    <p>Welkom! Deze website helpt je om goed voorbereid te starten aan je opleiding. Hier vind je essentiële informatie die je nodig hebt <strong>vóór je aan de afzonderlijke opleidingsonderdelen begint</strong>.</p>
+
+    <section>
+        <h2>🧰 Software installeren</h2>
+        <p>Installeer de juiste tools in deze volgorde:</p>
+        <ul>
+            <li><a href="https://ucll-introproject.github.io/gettingnstallation/vscode.htmlVisual Studio Code</a></li>
+            <li><a href="https://ucll-introproject.github.io/gettingstarted/installationGit</a></li>
+            <li><a href="https://ucll-introproject.github.io/geted/installation/github.htmlGitHub</a></li>
+            <li><a href="https://ucll-introproject.github.io/gettingstarted/installationtmlPython 3.11 of later</a></li>
+        </ul>
+        <p>Let op: kies bij Python voor <em>Custom installation</em> en vink <em>Add Python to environment variables</em> aan.</p>
+        <p>Bekijk ook de schermopnames en volg de workflow om het cursusmateriaal te downloaden en te testen met <code>pytest</code>.</p>
+    </section>
+
+    <section>
+        <h2>🆘 Eerste Hulp bij Python Problemen</h2>
+        <p>Loop je tegen foutmeldingen aan? Hier zijn oplossingen voor veelvoorkomende problemen:</p>
+        <ul>
+            <li>Python niet gevonden in terminal → controleer PATH of herinstalleer met administratorrechten</li>
+            <li>Pytest onbekend → herinstalleren via terminal met administratorrechten</li>
+            <li>VS Code herkent Python niet → start VS Code als administrator</li>
+            <li>Timeout warning bij pytest → installeer <code>pytest-timeout</code> of pas ini-file aan</li>
+        </ul>
+        <p>Meer info: <a href="https://realpython.com/add-pythonPython toevoegen aan PATH</a></p>
+    </section>
+
+    <section>
+        <h2>🤖 Mag ik met GenAI werken?</h2>
+        <p>Gebruik GenAI zoals ChatGPT verstandig:</p>
+        <ul>
+            <li>✅ Tijdens lessen: als ondersteuning na eigen poging</li>
+            <li>❌ Tijdens evaluaties: verboden</li>
+        </ul>
+        <p>Goede prompts vragen om uitleg of hints, niet om kant-en-klare oplossingen. Gebruik GenAI om theorie te begrijpen, voorbeeldvragen te genereren en je testvoorbereiding te versterken.</p>
+        <p>Voorbeeldprompt: “Geef me een hint hoe ik een lijst kan sorteren in Python, zonder de code te geven.”</p>
+    </section>
+</div>
+</body>
+</html>
